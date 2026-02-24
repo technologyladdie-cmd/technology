@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SYNERGY | Group 1 Narrative Report</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;700;800&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #ff4d6d;
+            --secondary: #ff758c;
+            --dark: #0f0f12;
+            --glass: rgba(255, 255, 255, 0.05);
+            --border: rgba(255, 255, 255, 0.1);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body { 
+            background-color: var(--dark); 
+            color: #efefef; 
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            overflow-x: hidden;
+            line-height: 1.8;
+        }
+
+        /* --- HERO SECTION --- */
+        .hero {
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            background: linear-gradient(rgba(15, 15, 18, 0.6), rgba(15, 15, 18, 0.9)), url('background_namin.jpg') center/cover fixed;
+        }
+
+        .hero-content h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(3rem, 12vw, 8rem);
+            font-weight: 700;
+            font-style: italic;
+            background: linear-gradient(to bottom, #fff, var(--primary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            line-height: 1;
+        }
+
+        .submitted-to {
+            margin-top: 20px;
+            font-weight: 700;
+            letter-spacing: 4px;
+            color: var(--secondary);
+            text-transform: uppercase;
+            font-size: 0.8rem;
+        }
+
+        /* --- MAIN WRAPPER --- */
+        .container { max-width: 1000px; margin: 0 auto; padding: 100px 20px; }
+
+        .content-card {
+            background: var(--glass);
+            backdrop-filter: blur(20px);
+            border: 1px solid var(--border);
+            border-radius: 40px;
+            padding: 60px;
+            margin-bottom: 120px;
+            opacity: 0;
+            transform: translateY(50px);
+            transition: all 1s ease-out;
+        }
+
+        .content-card.reveal { opacity: 1; transform: translateY(0); }
+
+        .section-tag {
+            color: var(--primary);
+            font-weight: 800;
+            font-size: 0.75rem;
+            letter-spacing: 5px;
+            text-transform: uppercase;
+            margin-bottom: 20px;
+            display: block;
+        }
+
+        h2 { font-family: 'Playfair Display', serif; font-size: 3rem; margin-bottom: 30px; color: #fff; }
+
+        .long-text { font-size: 1.2rem; color: #ccc; text-align: justify; margin-bottom: 40px; }
+
+        /* --- FULL WIDTH IMAGE (STRICT OVERFLOW) --- */
+        .large-image-frame {
+            width: 100%;
+            height: 600px;
+            border-radius: 30px;
+            overflow: hidden; /* Bawal lumagpas sa border */
+            border: 1px solid var(--border);
+            margin-bottom: 30px;
+            position: relative;
+        }
+
+        .large-image-frame img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover; /* Saktong sakto ang lapat */
+            transition: 1.5s ease;
+        }
+
+        .large-image-frame:hover img { transform: scale(1.05); }
+
+        /* --- BIG GRID --- */
+        .photo-grid-large {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+            margin-top: 40px;
+        }
+
+        .grid-box {
+            height: 400px;
+            border-radius: 25px;
+            overflow: hidden;
+            border: 1px solid var(--border);
+        }
+
+        .grid-box img { width: 100%; height: 100%; object-fit: cover; }
+
+        /* --- FOOTER --- */
+        footer {
+            text-align: center;
+            padding: 100px 20px;
+            background: rgba(0,0,0,0.3);
+        }
+
+        .footer-name { font-size: 1.5rem; font-family: 'Playfair Display', serif; color: var(--primary); }
+
+    </style>
+</head>
+<body>
+
+    <section class="hero">
+        <div class="hero-content">
+            <div class="submitted-to">Official Narrative Report</div>
+            <h1>SYNERGY.</h1>
+            <p style="letter-spacing: 10px; opacity: 0.6; margin-bottom: 30px;">GROUP 01 • 2024</p>
+            <div class="submitted-to" style="color: #fff;">Submitted to:<br><span style="color: var(--primary); font-size: 1.2rem;">Ma'am Jane Manabat</span></div>
+        </div>
+    </section>
+
+    <div class="container">
+        
+        <div class="content-card">
+            <span class="section-tag">Philosophical Foundation</span>
+            <h2>The Concept of Solidarity</h2>
+            <p class="long-text">
+                Community engagement is more than just a requirement; it is a vital process that bridges the gap between individuals and their collective goals. At its heart, engagement is about active participation—the heartbeat of a community where every individual is encouraged to contribute their unique skills and perspectives to shape their shared environment. 
+                <br><br>
+                Solidarity, on the other hand, is the invisible thread that binds us together. It is a firm and persevering determination to commit oneself to the common good. It is not a feeling of vague compassion, but a powerful realization that we are all responsible for one another. In our project at Irawan, solidarity was seen in how our group operated as one single unit—where personal interests were set aside to ensure that the children we served felt the warmth of a community that cares for their future and their education.
+            </p>
+        </div>
+
+        <div class="content-card">
+            <span class="section-tag">Phase I: Architectural Planning</span>
+            <h2>Blueprints and Ambitions</h2>
+            <p class="long-text">
+                Ang aming paglalakbay ay hindi nagsimula sa mismong venue, kundi sa mga oras ng masinsinang pag-uusap at pagpaplano. Bilang isang grupo, nagkaroon kami ng mga brainstorming sessions kung saan binuo namin ang bawat aktibidad na magbibigay ng saya at kaalaman sa mga bata. 
+                <br><br>
+                Hindi naging hadlang ang resources dahil ang bawat miyembro ng Group 1 ay buong-pusong nag-ambag ng kanilang personal na pondo para mabili ang mga sangkap sa pagkain at ang mga school supplies na aming ipapamahagi. Siniguro rin namin ang legalidad ng aming pagkilos sa pamamagitan ng paggawa ng mga pormal na sulat para sa School Principal at Elementary School Head, na nagpapatunay na ang aming layunin ay tapat at organisado.
+            </p>
+            <div class="large-image-frame">
+                <img src="pic_planning.jpg" alt="Planning Stage">
+            </div>
+        </div>
+
+        <div class="content-card">
+            <span class="section-tag">Phase II: System Deployment</span>
+            <h2>Technical Precision</h2>
+            <p class="long-text">
+                Bilang Technical Lead, ang aking responsibilidad ay siguraduhin na ang daloy ng aming programa ay magiging flawless. Pagdating namin sa venue, agad kaming kumilos para linisin ang stage area upang maging presentable ito sa mga bata. 
+                <br><br>
+                Pinangunahan ko ang pag-install ng mga audio systems, pag-aayos ng mga microphones, at pag-setup ng TV display para sa aming presentation. Hindi madali ang pag-route ng mga kable at pag-check ng sound levels, ngunit kailangan itong gawin nang tama. Nagsagawa kami ng thorough sound checks at nagpatugtog ng background music upang masigurong ang bawat salita at bawat slide ng aming PowerPoint ay malinaw na makakarating sa aming mga munting tagapakinig.
+            </p>
+            <div class="photo-grid-large">
+                <div class="grid-box"><img src="setup1.jpg"></div>
+                <div class="grid-box"><img src="setup2.jpg"></div>
+            </div>
+        </div>
+
+        <div class="content-card">
+            <span class="section-tag">Phase III: Community Immersion</span>
+            <h2>Impact and Education</h2>
+            <p class="long-text">
+                Ang highlight ng aming misyon ay ang interaction sa mga bata. Sinimulan namin ang programa sa pamamagitan ng mga laro na naglalayong basagin ang yelo at magbigay ng purong kagalakan. Matapos ang tawanan, aming inihain ang mga inihandang pagkain bilang simbolo ng aming hospitality. 
+                <br><br>
+                Kasunod nito ay ang aming educational segment—isang masusing talakayan tungkol sa teknolohiya at tamang paggamit ng Social Media. Layunin naming imulat sila sa mga oportunidad at panganib ng digital world. Bilang pagtatapos, bawat bata ay nakatanggap ng mga notebooks at school supplies. Ang makita ang kanilang mga ngiti habang hawak ang mga gamit na ito ang pinakamagandang bayad sa lahat ng aming pagod.
+            </p>
+            <div class="large-image-frame">
+                <img src="pic_gifts.jpg" alt="Gift Giving">
+            </div>
+        </div>
+
+        <div class="content-card">
+            <span class="section-tag">The Collective</span>
+            <h2>Group 1 Showcase</h2>
+            <p class="long-text">Ang tagumpay ng "Project Synergy" ay hindi dahil sa iisang tao lamang, kundi dahil sa pagkakaisa ng Group 1. Bawat isa ay may papel, bawat isa ay mahalaga.</p>
+            <div class="photo-grid-large">
+                <div class="grid-box"><img src="team1.jpg"></div>
+                <div class="grid-box"><img src="team2.jpg"></div>
+                <div class="grid-box" style="grid-column: span 2;"><img src="pic3.jpg"></div>
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        <div class="footer-name">SYNERGY: THE NARRATIVE</div>
+        <p style="margin-top: 20px; opacity: 0.5; letter-spacing: 3px;">SUBMITTED TO: MA'AM JANE MANABAT</p>
+        <p style="opacity: 0.3; font-size: 0.7rem; margin-top: 10px;">IRAWAN NATIONAL SCHOOL © 2024</p>
+    </footer>
+
+    <script>
+        // Reveal Logic
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('reveal');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.content-card').forEach(card => observer.observe(card));
+    </script>
+</body>
+</html>
